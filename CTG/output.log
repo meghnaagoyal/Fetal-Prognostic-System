@@ -1,0 +1,573 @@
+Dataset : NSP Dataset
+Machine Learning Model : Random Forest
+Algorithm : DEAP
+Accuracy : 0.9366197183098591
+F1 - Score : 0.9340511839040914
+Precision : 0.934147126157596
+Dataset : NSP Dataset
+Machine Learning Model : Random Forest
+Algorithm : MOGA
+Accuracy : 0.8145539906103286
+F1 - Score : 0.7632447271977894
+Precision : 0.8104068857589984
+Dataset : NSP Dataset
+Machine Learning Model : Random Forest
+Algorithm : GWO
+Accuracy : 0.9084507042253521
+F1 - Score : 0.906998207413627
+Precision : 0.906574904314636
+Dataset : NSP Dataset
+Machine Learning Model : Random Forest
+Algorithm : FPA
+Accuracy : 0.9366197183098591
+F1 - Score : 0.9352709874430173
+Precision : 0.9347504296834425
+Dataset : NSP Dataset
+Machine Learning Model : Random Forest
+Algorithm : IA
+Accuracy : 0.9342723004694836
+F1 - Score : 0.9321307472730458
+Precision : 0.9318389528031525
+Dataset : NSP Dataset
+Machine Learning Model : Random Forest
+Algorithm : BAT
+Accuracy : 0.9248826291079812
+F1 - Score : 0.9227207671690322
+Precision : 0.9217606732974178
+Dataset : NSP Dataset
+Machine Learning Model : Random Forest
+Algorithm : ABC
+Accuracy : 0.9107981220657277
+F1 - Score : 0.9094298836605436
+Precision : 0.9103715429833905
+Dataset : CLASS Dataset
+Machine Learning Model : Random Forest
+Algorithm : DEAP
+Accuracy : 0.8685446009389671
+F1 - Score : 0.8663635580474877
+Precision : 0.8713117053971924
+Dataset : CLASS Dataset
+Machine Learning Model : Random Forest
+Algorithm : MOGA
+Accuracy : 0.8732394366197183
+F1 - Score : 0.8711392910413934
+Precision : 0.8766488987899408
+Dataset : CLASS Dataset
+Machine Learning Model : Random Forest
+Algorithm : GWO
+Accuracy : 0.755868544600939
+F1 - Score : 0.7525971870887106
+Precision : 0.7623143720076767
+Dataset : CLASS Dataset
+Machine Learning Model : Random Forest
+Algorithm : FPA
+Accuracy : 0.8732394366197183
+F1 - Score : 0.8711392910413934
+Precision : 0.8766488987899408
+Dataset : CLASS Dataset
+Machine Learning Model : Random Forest
+Algorithm : IA
+Accuracy : 0.8755868544600939
+F1 - Score : 0.8732610068090944
+Precision : 0.8784237783231746
+Dataset : CLASS Dataset
+Machine Learning Model : Random Forest
+Algorithm : BAT
+Accuracy : 0.7981220657276995
+F1 - Score : 0.795859083390355
+Precision : 0.8044088565203201
+Dataset : CLASS Dataset
+Machine Learning Model : Random Forest
+Algorithm : ABC
+Accuracy : 0.8145539906103286
+F1 - Score : 0.8123593470655771
+Precision : 0.8190261633935841
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+Dataset : NSP Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : DEAP
+Accuracy : 0.8591549295774648
+F1 - Score : 0.8521979861137238
+Precision : 0.8552244685041465
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : NSP Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : MOGA
+Accuracy : 0.7934272300469484
+F1 - Score : 0.7213558713600947
+Precision : 0.6910082445894882
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+Dataset : NSP Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : GWO
+Accuracy : 0.7910798122065728
+F1 - Score : 0.7628670146824635
+Precision : 0.7991971703754596
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+Dataset : NSP Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : FPA
+Accuracy : 0.8497652582159625
+F1 - Score : 0.8419895535607299
+Precision : 0.8477714086316683
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+Dataset : NSP Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : IA
+Accuracy : 0.8661971830985915
+F1 - Score : 0.8604001726403819
+Precision : 0.8635569379064936
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+Dataset : NSP Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : BAT
+Accuracy : 0.8286384976525821
+F1 - Score : 0.8080533264570187
+Precision : 0.8278997105160607
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+Dataset : NSP Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : ABC
+Accuracy : 0.8309859154929577
+F1 - Score : 0.8220882757954244
+Precision : 0.8281610567358957
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : DEAP
+Accuracy : 0.5657276995305164
+F1 - Score : 0.5364158217349965
+Precision : 0.5617294722526254
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : MOGA
+Accuracy : 0.5704225352112676
+F1 - Score : 0.5415641236749794
+Precision : 0.5680699317712574
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : GWO
+Accuracy : 0.5352112676056338
+F1 - Score : 0.5201273409340483
+Precision : 0.5403432018522613
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : FPA
+Accuracy : 0.5704225352112676
+F1 - Score : 0.5415641236749794
+Precision : 0.5680699317712574
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : IA
+Accuracy : 0.5868544600938967
+F1 - Score : 0.5553025716009101
+Precision : 0.607890328147214
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : BAT
+Accuracy : 0.539906103286385
+F1 - Score : 0.5229326647594758
+Precision : 0.540133370809704
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py:464: UserWarning: X does not have valid feature names, but KNeighborsClassifier was fitted with feature names
+  warnings.warn(
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : K - Nearest Neighbour
+Algorithm : ABC
+Accuracy : 0.4953051643192488
+F1 - Score : 0.4568821612204127
+Precision : 0.45437402682202754
+
+Dataset : NSP Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : DEAP
+Accuracy : 0.8703007518796992
+F1 - Score : 0.8619080085457237
+Precision : 0.8654936359648026
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : NSP Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : MOGA
+Accuracy : 0.768796992481203
+F1 - Score : 0.6683059934640001
+Precision : 0.5910488156481429
+Dataset : NSP Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : GWO
+Accuracy : 0.8477443609022557
+F1 - Score : 0.8249383761082999
+Precision : 0.8420964333604714
+Dataset : NSP Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : FPA
+Accuracy : 0.8796992481203008
+F1 - Score : 0.876104153192178
+Precision : 0.8746310278497363
+Dataset : NSP Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : IA
+Accuracy : 0.8646616541353384
+F1 - Score : 0.8634695797764121
+Precision : 0.8659745229120922
+Dataset : NSP Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : BAT
+Accuracy : 0.8289473684210527
+F1 - Score : 0.7981702881453426
+Precision : 0.8096813297905652
+Dataset : NSP Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : ABC
+Accuracy : 0.8439849624060151
+F1 - Score : 0.8342200972837884
+Precision : 0.831625655628349
+Dataset : CLASS Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : DEAP
+Accuracy : 0.6127819548872181
+F1 - Score : 0.5911363495611622
+Precision : 0.6192414261218259
+Dataset : CLASS Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : MOGA
+Accuracy : 0.6710526315789473
+F1 - Score : 0.6584774089237936
+Precision : 0.6936695108521499
+Dataset : CLASS Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : GWO
+Accuracy : 0.575187969924812
+F1 - Score : 0.5539563032507225
+Precision : 0.5955236269488908
+Dataset : CLASS Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : FPA
+Accuracy : 0.7086466165413534
+F1 - Score : 0.7019626515954165
+Precision : 0.7107448179371834
+Dataset : CLASS Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : IA
+Accuracy : 0.6484962406015038
+F1 - Score : 0.6388666094320538
+Precision : 0.6978915332083179
+Dataset : CLASS Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : BAT
+Accuracy : 0.5545112781954887
+F1 - Score : 0.5502595108828433
+Precision : 0.6060779699710083
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : Artificial Neural Networks
+Algorithm : ABC
+Accuracy : 0.5375939849624061
+F1 - Score : 0.49964271834550467
+Precision : 0.51235780869452
+Dataset : NSP Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : DEAP
+Accuracy : 0.8176691729323309
+F1 - Score : 0.8252722451595924
+Precision : 0.857761704585661
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : NSP Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : MOGA
+Accuracy : 0.7913533834586466
+F1 - Score : 0.7119203360412526
+Precision : 0.6769928935277277
+Dataset : NSP Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : GWO
+Accuracy : 0.8120300751879699
+F1 - Score : 0.8085927630605755
+Precision : 0.8116502373445134
+Dataset : NSP Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : FPA
+Accuracy : 0.8120300751879699
+F1 - Score : 0.8269658138148116
+Precision : 0.8642785535266739
+Dataset : NSP Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : IA
+Accuracy : 0.8101503759398496
+F1 - Score : 0.8253079148310514
+Precision : 0.8607858583784176
+Dataset : NSP Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : BAT
+Accuracy : 0.8045112781954887
+F1 - Score : 0.8150843803734498
+Precision : 0.843735018253179
+Dataset : NSP Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : ABC
+Accuracy : 0.8383458646616542
+F1 - Score : 0.835292591731753
+Precision : 0.8343687161216997
+Dataset : CLASS Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : DEAP
+Accuracy : 0.5507518796992481
+F1 - Score : 0.5746498730318771
+Precision : 0.6728537764831113
+Dataset : CLASS Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : MOGA
+Accuracy : 0.5488721804511278
+F1 - Score : 0.5755941560594428
+Precision : 0.6798260206740054
+Dataset : CLASS Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : GWO
+Accuracy : 0.287593984962406
+F1 - Score : 0.2574187846120731
+Precision : 0.3300778626581925
+Dataset : CLASS Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : FPA
+Accuracy : 0.5488721804511278
+F1 - Score : 0.5755941560594428
+Precision : 0.6798260206740054
+Dataset : CLASS Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : IA
+Accuracy : 0.5357142857142857
+F1 - Score : 0.5634827773937864
+Precision : 0.7012015466969559
+Dataset : CLASS Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : BAT
+Accuracy : 0.30639097744360905
+F1 - Score : 0.3070711907811915
+Precision : 0.5511219536482779
+Dataset : CLASS Dataset
+Machine Learning Model : Naive Bayes
+Algorithm : ABC
+Accuracy : 0.693609022556391
+F1 - Score : 0.6883101924724043
+Precision : 0.6939441990791589
+Dataset : NSP Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : DEAP
+Accuracy : 0.8627819548872181
+F1 - Score : 0.8539984402857336
+Precision : 0.8541626838443768
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : NSP Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : MOGA
+Accuracy : 0.7838345864661654
+F1 - Score : 0.6994212462486689
+Precision : 0.6697244225924914
+Dataset : NSP Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : GWO
+Accuracy : 0.849624060150376
+F1 - Score : 0.8341875295429891
+Precision : 0.8372329174584813
+Dataset : NSP Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : FPA
+Accuracy : 0.868421052631579
+F1 - Score : 0.8634371219944397
+Precision : 0.8604901717390036
+Dataset : NSP Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : IA
+Accuracy : 0.8665413533834586
+F1 - Score : 0.8570861821226416
+Precision : 0.8568479575687156
+Dataset : NSP Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : BAT
+Accuracy : 0.8289473684210527
+F1 - Score : 0.8133640397098594
+Precision : 0.8156159642884268
+Dataset : NSP Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : ABC
+Accuracy : 0.8402255639097744
+F1 - Score : 0.8250795105848122
+Precision : 0.8242317377642295
+Dataset : CLASS Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : DEAP
+Accuracy : 0.693609022556391
+F1 - Score : 0.6886800686253524
+Precision : 0.688589894893871
+Dataset : CLASS Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : MOGA
+Accuracy : 0.7330827067669173
+F1 - Score : 0.7322128185220826
+Precision : 0.7336824791180697
+Dataset : CLASS Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : GWO
+Accuracy : 0.6578947368421053
+F1 - Score : 0.6526239220583729
+Precision : 0.652749731647738
+Dataset : CLASS Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : FPA
+Accuracy : 0.7330827067669173
+F1 - Score : 0.7322128185220826
+Precision : 0.7336824791180697
+Dataset : CLASS Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : IA
+Accuracy : 0.7349624060150376
+F1 - Score : 0.7294159756031984
+Precision : 0.7310285270687922
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : BAT
+Accuracy : 0.6390977443609023
+F1 - Score : 0.6251728276203314
+Precision : 0.6276933021131583
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+c:\Users\dellg\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1469: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Dataset : CLASS Dataset
+Machine Learning Model : Support Vector Machine
+Algorithm : ABC
+Accuracy : 0.6071428571428571
+F1 - Score : 0.5906836491443876
+Precision : 0.5910551462159316
